@@ -1,6 +1,6 @@
 
 export default {
-  basePath: 'https://FerJustinianoAyllon.github.io/blog_personal',
+  basePath: 'C:/Program Files/Git/blog_personal_angular',
   supportedLocales: {
   "en-US": ""
 },
