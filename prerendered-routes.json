@@ -1,0 +1,6 @@
+{
+  "routes": {
+    "/blog_personal": {},
+    "/blog_personal/about": {}
+  }
+}
